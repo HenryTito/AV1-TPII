@@ -55,9 +55,10 @@ if (cliente.nomeSocial === "Saul Goodman") {
     console.log("Better call Saul!")
 }
 
-//caso queira testar para ver se realmente é clone, aparecera no final do console
 
-dependente.telefones[0].numero = "000000000"
+//caso queira testar para ver se realmente é clone, aparecera no final do console  -> iguais em valor |  Independentes em memória
+
+//dependente.telefones[0].numero = "000000000"
 
 console.log("Cliente:", cliente.telefones[0].numero)
 console.log("Dependente:", dependente.telefones[0].numero)
